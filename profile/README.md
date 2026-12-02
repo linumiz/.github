@@ -15,10 +15,7 @@ releases are on GitLab.
 
 - AURIX TriCore: [zephyr-aurix](https://github.com/linumiz/zephyr-aurix),
   [hal_infineon-aurix](https://github.com/linumiz/hal_infineon-aurix),
-  [zephyr-apps-aurix](https://github.com/linumiz/zephyr-apps-aurix),
   [nuttx-aurix](https://github.com/linumiz/nuttx-aurix),
-  [nuttx-apps-aurix](https://github.com/linumiz/nuttx-apps-aurix),
-  [nuttx-ntfc-aurix](https://github.com/linumiz/nuttx-ntfc-aurix),
   [qemu-aurix](https://github.com/linumiz/qemu-aurix),
   [openocd-aurix](https://github.com/linumiz/openocd-aurix),
   [binutils-gdb-aurix](https://github.com/linumiz/binutils-gdb-aurix)
